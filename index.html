@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://hjm-academic.github.io/">
+  <meta name="theme-color" content="#f7f7f3">
+  <meta name="description" content="Huang Jiaming is a Ph.D. student at the University of Electronic Science and Technology of China, working on NLP and multimodal affective computing.">
+  <title>Huang Jiaming — Academic Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f7f7f3;--white:#fff;--ink:#162421;--muted:#65716d;--line:#dfe5df;--green:#347664;--lime:#d9e85d;--blue:#dce9e5;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--mono:'DM Mono',monospace}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 56px));margin:auto}.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:700;letter-spacing:-.04em;font-size:19px}.brand span{color:var(--green)}nav{display:flex;gap:27px;align-items:center;font-size:13px;color:#56635e}nav a:hover{color:var(--green)}.lang{border:1px solid var(--line);background:transparent;border-radius:99px;padding:8px 12px;font:12px var(--mono);cursor:pointer;color:var(--ink)}
+    .hero{display:grid;grid-template-columns:1.08fr .92fr;gap:68px;align-items:center;padding:78px 0 74px}.eyebrow,.section-kicker{font:11px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--green)}h1{font:500 clamp(48px,6.2vw,76px)/.99 var(--serif);letter-spacing:-.055em;margin:20px 0 8px}.cn-name{font-size:21px;color:#5c6a65;margin:0 0 20px;letter-spacing:.06em}.role{font-size:15px;color:#41514b;line-height:1.65;margin:0 0 18px}.intro{font-size:15px;color:#68746f;line-height:1.85;max-width:590px}.hero-links{display:flex;gap:11px;flex-wrap:wrap;margin-top:27px}.pill{font:12px var(--mono);border:1px solid var(--line);padding:10px 14px;border-radius:99px;transition:.2s}.pill:hover{border-color:var(--green);color:var(--green);transform:translateY(-1px)}.portrait{position:relative;max-width:430px;justify-self:end}.portrait:before{content:"";position:absolute;inset:22px -18px -18px 22px;background:var(--lime);border-radius:5px}.portrait img{width:100%;height:470px;object-fit:cover;object-position:57% 45%;display:block;position:relative;border-radius:4px;filter:saturate(.82)}.photo-note{position:absolute;right:-18px;bottom:17px;background:var(--white);padding:12px 16px;font:10px var(--mono);letter-spacing:.06em;color:var(--muted);z-index:1;box-shadow:0 8px 24px #15251e12}
+    .summary-kicker{font:10px var(--mono);letter-spacing:.13em;color:var(--green);text-transform:uppercase;margin:0 0 11px}.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:23px 0;margin-bottom:77px}.stat{padding:0 25px;border-right:1px solid var(--line);transition:color .2s}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat:hover{color:var(--green)}.stat strong{font:500 23px var(--serif);display:block}.stat span{font:10px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.1em}.stat small{display:block;margin-top:9px;font:10px var(--sans);color:var(--muted);letter-spacing:0}.stat:hover small,.stat:focus-visible small{color:var(--green)}
+    section{padding:0 0 76px;scroll-margin-top:25px}.section-head{display:grid;grid-template-columns:210px 1fr;gap:35px;margin-bottom:27px}.section-kicker{padding-top:9px}.section-title{font:500 34px/1.15 var(--serif);letter-spacing:-.035em;margin:0}.section-lead{color:var(--muted);line-height:1.7;font-size:14px;margin:10px 0 0;max-width:730px}.research-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-left:245px}.research-card{background:var(--white);border:1px solid var(--line);padding:22px 20px 23px;min-height:155px;border-radius:4px}.number{font:10px var(--mono);color:var(--green)}.research-card h3{font:600 16px var(--sans);margin:16px 0 8px}.research-card p{font-size:12px;color:var(--muted);line-height:1.7;margin:0}
+    .pub-list{border-top:1px solid var(--line)}.pub{display:grid;grid-template-columns:78px 1fr 140px;gap:22px;padding:21px 0;border-bottom:1px solid var(--line);align-items:start}.pub-year{font:11px var(--mono);color:var(--green);padding-top:3px}.pub h3{font-size:15px;line-height:1.5;margin:0 0 7px;font-weight:600}.authors{font-size:12px;color:#707b76;line-height:1.6}.venue{font-size:12px;color:#475650;line-height:1.5;font-style:italic;margin-top:3px}.tag{display:inline-block;margin-top:8px;padding:4px 8px;border-radius:99px;background:#e8efeb;color:#3c6256;font:10px var(--mono)}.tag.accepted{background:#f1f0e7;color:#77713e}.pub-link{justify-self:end;font:10px var(--mono);color:var(--green);padding-top:4px}.pub-link:hover{text-decoration:underline}
+    .service-panel{display:grid;grid-template-columns:1fr 1fr;gap:14px}.service-card{background:var(--white);border:1px solid var(--line);padding:24px;border-radius:4px}.service-card h3{font:500 21px var(--serif);margin:0 0 15px}.service-list{display:flex;flex-wrap:wrap;gap:8px}.service-chip{font-size:12px;padding:9px 11px;border:1px solid var(--line);border-radius:3px;color:#495952}.service-chip b{font-weight:600;color:var(--ink)}.service-note{font-size:11px;color:var(--muted);line-height:1.6;margin:13px 0 0}
+    .timeline{border-top:1px solid var(--line)}.timeline-row{display:grid;grid-template-columns:150px 1fr 150px;gap:20px;padding:17px 0;border-bottom:1px solid var(--line);font-size:13px}.timeline-row .date{font:10px var(--mono);color:var(--green);padding-top:3px}.timeline-row strong{font-weight:600}.timeline-row span:last-child{text-align:right;color:var(--muted);font-size:12px}
+    .footer{border-top:1px solid var(--line);padding:27px 0 34px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px}.footer .mono{font:10px var(--mono);letter-spacing:.06em}
+    [data-lang="zh"]{display:none}.zh .en{display:none}.zh [data-lang="zh"]{display:revert}.zh [data-block="zh"]{display:block}.zh [data-block="en"]{display:none}
+    @media(max-width:800px){.wrap{width:min(100% - 36px,600px)}nav{gap:12px;font-size:11px}.nav-extra{display:none}.hero{grid-template-columns:1fr;gap:35px;padding:52px 0 46px}.portrait{justify-self:start;width:min(100%,420px);margin:0 18px 15px 0}.portrait img{height:420px}.stats{grid-template-columns:1fr;margin-bottom:58px}.stat{padding:13px 0;border-right:0;border-bottom:1px solid var(--line)}.stat:first-child{padding-top:0}.stat:last-child{border-bottom:0}.stat strong{font-size:20px}.section-head{grid-template-columns:1fr;gap:9px}.research-grid{margin-left:0;grid-template-columns:1fr}.research-card{min-height:unset}.pub{grid-template-columns:54px 1fr;gap:12px}.pub-link{grid-column:2;justify-self:start;padding-top:0}.service-panel{grid-template-columns:1fr}.timeline-row{grid-template-columns:90px 1fr;gap:10px}.timeline-row span:last-child{grid-column:2;text-align:left}.footer{flex-direction:column}.stat{padding:13px 0}.stat strong{font-size:20px}}
+    @media(max-width:480px){nav a:nth-child(n+4){display:none}.brand{font-size:17px}h1{font-size:52px}.portrait img{height:360px}.stats span{letter-spacing:0}.pub h3{font-size:14px}}
+
+    .portrait{width:100%;isolation:isolate}
+    .portrait:before{z-index:-1;bottom:45px;background:var(--lime)}
+    .photo-stage{position:relative;overflow:hidden;border-radius:4px;background:#e6edeb}
+    .portrait .photo-frame{margin:0}
+    .portrait .photo-frame img{filter:none;object-position:center}
+    .portrait .mountain img{object-fit:contain}
+    .portrait .sunset img{object-position:50% 60%}
+    .photo-note{right:0;bottom:12px;text-transform:uppercase;border-radius:3px 0 0 3px;margin:0}
+    .photo-strip{display:flex;align-items:center;gap:8px;margin-top:12px}
+    .photo-thumb{width:62px;height:49px;padding:3px;border:1px solid var(--line);border-radius:5px;background:var(--paper);cursor:pointer}
+    .photo-thumb[aria-pressed="true"]{border:2px solid var(--green);padding:2px}
+    .portrait .photo-thumb img{width:100%;height:100%;border-radius:2px;object-fit:cover;filter:none}.portrait .photo-thumb.mountain img{object-position:50% 80%}
+    .photo-count{margin-left:auto;color:var(--muted);font:11px var(--mono)}
+    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    .pub{grid-template-columns:78px minmax(0,1fr);gap:22px;padding:21px 15px}
+    .pub-body{min-width:0}
+    .pub.featured{background:#edf3ef;border-left:3px solid var(--green);padding-left:12px}
+    .pub h3{font-size:17px;margin-bottom:5px}
+    .pub h3 a:hover,.pub h3 a:focus-visible{color:var(--green);text-decoration:underline}
+    .pub .authors{font-size:13px}.pub .authors b{color:var(--ink);font-weight:700}
+    .pub .authors sup{font-size:9px}
+    .pub-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+    .pub-tags .tag{margin-top:0}
+    .pub-tags a:hover{text-decoration:underline}
+    .paper-summary{font-size:14px;line-height:1.65;color:#495852;margin:10px 0 0;max-width:780px}
+    .pub-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:10px}
+    .pub-links .pub-link{justify-self:start;padding:0;font-size:11px}
+    .pub-legend{font-size:11px;color:var(--muted);margin:11px 0 0}
+    :focus-visible{outline:2px solid var(--green);outline-offset:3px}
+    @media(max-width:800px){.portrait{width:min(100%,420px)}.pub{grid-template-columns:52px minmax(0,1fr);gap:10px;padding:17px 8px}.pub.featured{padding-left:5px}}
+    @media(max-width:480px){.pub{grid-template-columns:minmax(0,1fr);gap:5px}.pub h3{font-size:15px}.paper-summary{font-size:13px}.portrait .photo-frame img{height:clamp(250px,88vw,360px)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+    /* Publications: position both columns explicitly; anchors never occupy a grid cell. */
+    #publications .publication-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+    #publications .pub-filters{display:flex;flex-wrap:wrap;gap:8px}
+    .pub-filters button{border:1px solid #cdd9d2;background:#fff;border-radius:99px;padding:8px 13px;color:#243b33;font:600 12px var(--sans);cursor:pointer}
+    .pub-filters button[aria-pressed=true]{background:#234d3f;border-color:#234d3f;color:#fff}
+    .paper-count{font:12px var(--mono);color:var(--muted)}
+    #publications .pub-list{display:grid;gap:26px;border:0}
+    #publications .paper-group{margin:0;scroll-margin-top:52px}
+    #publications .paper-group[hidden]{display:none}
+    .paper-group-list{display:grid;gap:12px}
+    .paper-group-heading{font:700 clamp(17px,2vw,22px)/1.3 var(--sans);color:#234438;margin:0 0 10px;padding:0 0 8px;border-bottom:1px solid #cdd9d2}
+    #publications .paper-card{position:relative;display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);grid-template-areas:"cover main";gap:22px;padding:18px;border:1px solid #d9e2dc;border-radius:12px;background:#fff;align-items:start}
+    #publications .paper-card[hidden]{display:none}
+    #publications .paper-card.featured{background:#f0f6f1;border-color:#9cb9ab;box-shadow:inset 3px 0 #347664}
+    .paper-anchor{position:absolute;top:0;left:0;scroll-margin-top:18px}
+    .paper-cover{grid-area:cover;position:relative;display:block;width:100%;padding:0;border:0;border-radius:8px;background:#fff;overflow:hidden;text-align:left}
+    .paper-cover img{display:block;width:100%;height:auto;aspect-ratio:5/3}
+    #publications .pub-body{grid-area:main;min-width:0;overflow-wrap:break-word}
+    .paper-kicker,.paper-ranks,.pub-links{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+    .paper-kicker{margin:0 0 7px;color:#3a6858;font:11px var(--mono);letter-spacing:.035em;text-transform:uppercase}
+    .paper-role{background:#e2eee6;color:#285241;padding:3px 6px;border-radius:3px}
+    #publications .pub h4{font:700 clamp(16px,1.6vw,19px)/1.35 var(--sans);margin:0 0 6px}
+    #publications .authors{font-size:13px}
+    #publications .venue{color:#415750;font-size:13px;margin:4px 0 0}
+    .paper-ranks{margin-top:9px}
+    .paper-rank{font:600 11px var(--sans);padding:4px 8px;border-radius:4px;white-space:nowrap;border:1px solid transparent}
+    .paper-rank.jcr{background:#e9e3f6;color:#4b3275}.paper-rank.cas{background:#e5efe3;color:#244d39}.paper-rank.ccf{background:#e4ecf8;color:#244a72}.paper-rank.caai{background:#f4e8d1;color:#634207}.paper-rank.neutral{background:#f1f3f2;color:#48534e}.paper-rank.jif{background:#dcece9;color:#165049}.paper-rank.core{background:#f0e0eb;color:#713c61}.paper-kicker time{white-space:nowrap;font-variant-numeric:tabular-nums}.paper-order-note{margin:0 0 12px;color:var(--muted);font:13px/1.5 var(--sans)}
+    a.paper-rank:hover{text-decoration:underline}
+    #publications .paper-summary{max-width:none;margin:10px 0 0;font-size:14px}
+    #publications .pub-links{margin-top:10px;gap:6px 8px}
+    #publications .pub-link{padding:6px 9px;background:#fff;border:1px solid #cbdad2;border-radius:5px;color:#214c3b;font:600 12px var(--sans)}
+    #publications .pub-link:hover{background:#e7f2eb}
+    .link-note,.rank-note{font-size:12px;color:#4d5c55;margin:10px 0 0;line-height:1.55}
+    @media(max-width:950px){#publications .paper-card{grid-template-columns:minmax(0,176px) minmax(0,1fr);gap:16px}}
+    @media(max-width:640px){#publications .paper-card{grid-template-columns:minmax(0,1fr);grid-template-areas:"cover" "main";padding:13px;gap:13px}.paper-cover{width:min(100%,390px)}}
+
+    .paper-cover.paper-original{background:#fff;border:1px solid #d1ded5;padding:10px;overflow:visible}
+    .paper-cover.paper-original img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;margin:0 auto}
+    .paper-cover-missing{grid-area:cover;display:grid;align-content:center;min-height:110px;padding:10px;background:#f5f8f6;border:1px dashed #c7d4cc;border-radius:8px;text-align:center;color:#4b5b52;font:12px var(--sans)}
+
+    #publications .paper-no-figure .pub-body{grid-column:1/-1}
+    .paper-cover.paper-original{margin:0;cursor:default}
+    .paper-cover.paper-original img{max-height:none}
+    .whale-stream{pointer-events:none;position:fixed;inset:0;z-index:0;overflow:hidden}
+    .whale-stream canvas{display:block;width:100%;height:100%}
+    .topbar,main,.footer{position:relative;z-index:1}
+    @media(max-width:1199px){
+      .whale-stream{position:relative;inset:auto;height:56px;margin:10px 0 -16px;opacity:.9}
+    }
+    @media(prefers-reduced-motion:reduce){.whale-stream{opacity:.6}}
+
+    .moon-garden{margin:24px 0 29px;overflow:hidden;background:#131c29;border:1px solid #2b3541;border-radius:12px;position:relative;scroll-margin-top:40px;color:#e9eef1}
+    .mg-stage{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:11/5;background:#142235}
+    .mg-stage img,.mg-stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+    .mg-stage svg{pointer-events:none}
+    .moon-garden figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;border-top:1px solid #adbac826}
+    .mg-eyebrow{display:block;margin:0 0 2px;font:9px var(--mono);letter-spacing:.19em;color:#a5b8c9}
+    .mg-title{font:500 19px/1.2 var(--serif);letter-spacing:.015em}
+    .mg-controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+    .mg-controls button{background:transparent;border:1px solid #9eb2c95c;border-radius:30px;color:#e9eef6;padding:5px 11px;min-height:34px;cursor:pointer;font:11px var(--sans)}
+    .mg-controls button:hover{background:#26394d}
+    .mg-controls button:focus-visible{outline:2px solid #e0bc84;outline-offset:2px}
+    .mg-glint{transform-box:fill-box;transform-origin:center;opacity:.38;animation:mg-glint var(--period) ease-in-out var(--phase) infinite alternate both}
+    @keyframes mg-glint{0%{opacity:.06;transform:scaleX(.67)}100%{opacity:.70;transform:scaleX(1.12)}}
+    .moon-garden:not(.mg-active) .mg-glint{animation-play-state:paused}
+    @media(max-width:640px){.moon-garden{margin:16px 0 22px}.moon-garden figcaption{padding:8px 9px}.mg-eyebrow{font-size:8px}.mg-title{font-size:16px}.mg-controls button{padding:4px 8px;min-height:35px}}
+    @media(prefers-reduced-motion:reduce){.moon-garden .mg-glint{animation:none;opacity:.13}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="#top">HJ<span>.</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#about"><span class="en">About</span><span data-lang="zh">简介</span></a><a href="#research"><span class="en">Research</span><span data-lang="zh">研究</span></a><a href="#publications"><span class="en">Publications</span><span data-lang="zh">论文</span></a><a class="nav-extra" href="#service"><span class="en">Service</span><span data-lang="zh">审稿</span></a><a class="nav-extra" href="#elsewhere"><span class="en">More</span><span data-lang="zh">更多</span></a>
+        <button class="lang" id="langToggle" aria-label="Switch language">中 / EN</button>
+      </nav>
+    </header>
+    <div class="whale-stream" aria-hidden="true"><canvas id="whale-stream-canvas"></canvas></div>
+    <main id="top">
+      <section class="hero" id="about">
+        <div>
+          <div class="eyebrow">Ph.D. Student · UESTC</div>
+          <h1>Huang<br>Jiaming</h1>
+          <p class="cn-name">黄珈铭</p>
+          <p class="role en">School of Computer Science and Engineering<br>University of Electronic Science and Technology of China</p>
+          <p class="role" data-lang="zh">电子科技大学 · 计算机科学与工程学院<br>博士研究生（2024 年至今）</p>
+          <p class="intro en">I am a Ph.D. student at UESTC advised by Prof. Fuji Ren. I study how models can transfer sentiment predictions across domains and use evidence from language, sound, and video to understand emotions in social interactions.</p>
+          <p class="intro" data-lang="zh">我在电子科技大学计算机科学与工程学院攻读博士学位，导师为任福继教授。我研究如何将情感预测迁移到新的领域，以及如何结合文字、声音和视频线索理解社交互动中的情绪。</p>
+          <div class="hero-links"><a class="pill" href="#publications"><span class="en">Selected publications ↘</span><span data-lang="zh">代表性成果 ↘</span></a><a class="pill" href="https://github.com/blueberry-hjm"><span class="en">GitHub ↗</span><span data-lang="zh">GitHub ↗</span></a><a class="pill" href="#service"><span class="en">Academic service ↘</span><span data-lang="zh">学术审稿 ↘</span></a></div>
+        </div>
+        <div class="portrait" id="profile-photos" role="group" aria-label="Personal photos">
+          <div class="photo-stage"><figure class="photo-frame kyoto" id="photo-0"><img src="huang-jiaming.jpg" alt="Huang Jiaming in Kyoto" data-alt-en="Huang Jiaming in Kyoto" data-alt-zh="黄珈铭在京都" decoding="async"><figcaption class="photo-note"><span class="en">Kyoto</span><span data-lang="zh">京都</span></figcaption></figure><figure class="photo-frame mountain" id="photo-1" hidden><img src="photo-snow.webp" alt="Huang Jiaming sitting in the snow beneath mountain peaks" data-alt-en="Huang Jiaming sitting in the snow beneath mountain peaks" data-alt-zh="黄珈铭坐在雪地上，远处是雪山" decoding="async"><figcaption class="photo-note"><span class="en">Snowy mountains</span><span data-lang="zh">雪山</span></figcaption></figure><figure class="photo-frame sunset" id="photo-2" hidden><img src="photo-sunset.webp" alt="Sunset reflected in shallow water" data-alt-en="Sunset reflected in shallow water" data-alt-zh="落日倒映在浅水中" decoding="async"><figcaption class="photo-note"><span class="en">Sunset by the water</span><span data-lang="zh">水边落日</span></figcaption></figure></div>
+          <div class="photo-strip"><button type="button" class="photo-thumb kyoto" aria-controls="photo-0" aria-pressed="true"><img src="huang-jiaming.jpg" alt="" decoding="async"><span class="sr-only"><span class="en">Kyoto</span><span data-lang="zh">京都</span></span></button><button type="button" class="photo-thumb mountain" aria-controls="photo-1" aria-pressed="false"><img src="photo-snow.webp" alt="" decoding="async"><span class="sr-only"><span class="en">Snowy mountains</span><span data-lang="zh">雪山</span></span></button><button type="button" class="photo-thumb sunset" aria-controls="photo-2" aria-pressed="false"><img src="photo-sunset.webp" alt="" decoding="async"><span class="sr-only"><span class="en">Sunset by the water</span><span data-lang="zh">水边落日</span></span></button><span class="photo-count" aria-hidden="true">01 / 03</span></div>
+          <span class="sr-only" id="photo-status" aria-live="polite"></span>
+        </div>
+      </section>
+      <section id="research">
+        <div class="section-head"><div class="section-kicker">01 / Research</div><div><h2 class="section-title en">Questions I work on</h2><h2 class="section-title" data-lang="zh">研究方向</h2><p class="section-lead en">I study how models can identify, align, and reason about affective signals across domains and modalities.</p><p class="section-lead" data-lang="zh">我关注模型如何在跨领域、跨模态场景中识别、对齐并推理情感信息。</p></div></div>
+        <div class="research-grid">
+          <article class="research-card"><span class="number">01 — NLP</span><h3 class="en">Fine-grained Sentiment Analysis</h3><h3 data-lang="zh">细粒度情感分析</h3><p class="en">Aspect-level opinion extraction, sentiment quadruplet prediction, and cross-domain adaptation.</p><p data-lang="zh">方面级观点抽取、情感四元组预测与跨领域迁移。</p></article>
+          <article class="research-card"><span class="number">02 — MULTIMODAL</span><h3 class="en">Multimodal Affective Computing</h3><h3 data-lang="zh">多模态情感计算</h3><p class="en">Frequency-aware alignment and adaptive fusion of language, audio, and visual signals.</p><p data-lang="zh">语言、语音与视觉信号的频率感知对齐及自适应融合。</p></article>
+          <article class="research-card"><span class="number">03 — MLLM</span><h3 class="en">Multimodal Large Language Models</h3><h3 data-lang="zh">多模态大语言模型</h3><p class="en">Emotion perception and open-vocabulary affective understanding in complex settings.</p><p data-lang="zh">复杂场景下的情感感知与开放词汇情感理解。</p></article>
+        </div>
+      </section>
+      <figure class="moon-garden" id="moon-garden">
+        <div class="mg-stage" role="img" aria-label="双鹂栖柳，月光映在湖上。黄珈铭戴着黑框眼镜，穿浅绿色连帽衫，坐在凉亭里用膝上的 MacBook Pro 与 dot 对话。 Two orioles perch in a willow over a moonlit lake. In the pavilion, Jiaming Huang, in black-rimmed glasses and a light sage hoodie, chats with dot on a MacBook Pro resting on his lap.">
+          <img src="moon-garden-sage.webp" srcset="moon-garden-sage-small.webp 880w, moon-garden-sage.webp 1760w" sizes="(max-width: 640px) calc(100vw - 36px), 1120px" width="1760" height="800" loading="lazy" decoding="async" alt="">
+          <svg viewBox="0 0 1100 500" aria-hidden="true">
+            <defs>
+            <linearGradient id="mg-plume" x1=".12" y1=".12" x2=".75" y2=".94">
+              <stop stop-color="#b69430"/><stop offset=".42" stop-color="#e9b636"/><stop offset=".69" stop-color="#f6cf61"/><stop offset="1" stop-color="#a46e22"/>
+            </linearGradient>
+            <radialGradient id="mg-head" cx=".53" cy=".22" r=".92">
+              <stop stop-color="#ffe180"/><stop offset=".48" stop-color="#e9ba3f"/><stop offset="1" stop-color="#aa7521"/>
+            </radialGradient>
+            <linearGradient id="mg-primaries" x1="1" y1="0" x2=".15" y2=".87">
+              <stop stop-color="#6c654a"/><stop offset=".48" stop-color="#34393a"/><stop offset="1" stop-color="#171f29"/>
+            </linearGradient>
+            <linearGradient id="mg-beak" x2=".2" y2="1"><stop stop-color="#e19b89"/><stop offset="1" stop-color="#92584c"/></linearGradient>
+            <g id="mg-tail">
+              <path d="M-8 2Q-19 4-34 10l-1 3q10-1 19-5q-10 4-18 7l2 2q14-4 25-11Z" fill="#252e32"/>
+              <path d="M-28 8l-6 2l-1 3l6-1m1 1l-6 2l2 2l5-2" fill="#c49c42"/>
+              <path d="M-33 12q7-3 16-5m-13 8q8-3 16-7" fill="none" stroke="#9a8548" stroke-width=".47" opacity=".75"/>
+            </g>
+            <g id="mg-bird-body">
+              <path d="M-16 1Q-9-8 1-8q4-5 10-4q7 1 8 8q-1 6-6 8q-4 6-12 6q-9 0-17-9Z" fill="url(#mg-plume)"/>
+              <path d="M-10 1Q-4 3 2-1q5-4 3-7q2-5 8-4q6 2 6 7q0 5-6 8Q6 6 1 6Q-6 5-10 1Z" fill="url(#mg-head)"/>
+              <path d="M17-7Q12-8 9-7Q5-7 4-9l-5 1Q-2-5 2-4q4 2 9-1q3-1 7 0Z" fill="#202729"/>
+              <path d="M-10 2q6 4 11 4q5 0 9-3m-17 2q4 3 9 3m-2-4q5 0 7-2" fill="none" stroke="#ffe2a0" stroke-width=".48" opacity=".59"/>
+              <path d="M18-6q4 0 8 2l-1 1l-7 1Z" fill="url(#mg-beak)"/><path d="M18-4l7 0" stroke="#754a44" stroke-width=".45"/>
+              <circle cx="13.8" cy="-6.45" r="1.4" fill="#a4634c"/><circle cx="13.9" cy="-6.48" r=".87" fill="#131a20"/><circle cx="14.2" cy="-6.82" r=".36" fill="#fff5cb"/>
+              <path d="M7-10q2-1 5-.7m-8 2q1-1.3 2-1.5" stroke="#fff0b2" stroke-width=".55" fill="none" opacity=".64"/>
+            </g>
+            <g id="mg-wing-open">
+              <path d="M3 1Q0-8-10-16q-8-7-23-10q-7-1-10 1q7 3 12 6q-9-3-13-3q-1 1 2 3l11 6l-10-3q-3 0 .2 2l10 6l-8-3q-1 1 3 3l8 5l-6-1q1 2 7 5q10 4 20 3l7-1Z" fill="url(#mg-primaries)"/>
+              <path d="M2 0Q-2-11-16-15l-8-3q8 6 10 9l-5-2q2 4 6 6q-7-2-10-4q6 8 13 10q6 3 12-1Z" fill="#c69d3b" opacity=".86"/>
+              <path d="M-33-24l17 12m-22-9l19 12m-19-6l18 10m-15-6l14 8m-11-3l11 5M-17-13l7 6m-8-2l9 5" fill="none" stroke="#b9ab83" stroke-width=".55" opacity=".66"/>
+            </g>
+            <g id="mg-wing-fold">
+              <path d="M5-3Q-6-9-14-1q-5 5-13 9q10 0 18-3Q1 5 5-3Z" fill="url(#mg-primaries)"/>
+              <path d="M3-4q-9-1-15 5q5-3 11-3q-4 3-8 4q4 1 9-2Z" fill="#c8a146"/>
+              <path d="M-25 7l12-6m-9 7l12-6m-9 6l12-6" stroke="#8a8664" stroke-width=".48" fill="none" opacity=".66"/>
+            </g>
+            <g id="mg-legs">
+              <path d="M-1 7l-1 3l2 2m5-6l0 4l3 2m-11-1q3-1 5 1l-1.5 1.4m4-2.5q4-1 5 1.2l-1 1" fill="none" stroke="#bdb0a0" stroke-width="1.05" stroke-linecap="round"/>
+            </g>
+            </defs>
+            <g fill="none" stroke="#dfecff" stroke-linecap="round" style="mix-blend-mode:screen"><path class="mg-glint" style="--period:3.63s;--phase:-4.23s" d="M454.2 317.0 h8.9" opacity=".3" stroke-width="0.68"/><path class="mg-glint" style="--period:3.64s;--phase:-1.36s" d="M455.7 323.2 h9.7" opacity=".3" stroke-width="1.03"/><path class="mg-glint" style="--period:2.13s;--phase:-1.00s" d="M457.6 329.4 h10.6" opacity=".3" stroke-width="1.22"/><path class="mg-glint" style="--period:4.05s;--phase:-2.84s" d="M459.1 335.6 h5.2" opacity=".3" stroke-width="0.58"/><path class="mg-glint" style="--period:2.26s;--phase:-2.93s" d="M461.2 341.8 h10.2" opacity=".3" stroke-width="0.55"/><path class="mg-glint" style="--period:2.37s;--phase:-4.40s" d="M458.7 348.0 h3.5" opacity=".3" stroke-width="0.79"/><path class="mg-glint" style="--period:3.50s;--phase:-3.93s" d="M475.7 354.2 h8.1" opacity=".3" stroke-width="1.03"/><path class="mg-glint" style="--period:3.57s;--phase:-0.82s" d="M447.2 360.4 h10.4" opacity=".3" stroke-width="0.53"/><path class="mg-glint" style="--period:2.34s;--phase:-2.04s" d="M473.2 366.6 h9.7" opacity=".3" stroke-width="0.64"/><path class="mg-glint" style="--period:2.09s;--phase:-3.68s" d="M471.2 372.8 h9.9" opacity=".3" stroke-width="0.53"/><path class="mg-glint" style="--period:3.87s;--phase:-0.51s" d="M454.7 379.0 h3.3" opacity=".3" stroke-width="0.90"/><path class="mg-glint" style="--period:3.72s;--phase:-2.41s" d="M442.8 385.2 h10.2" opacity=".3" stroke-width="0.84"/><path class="mg-glint" style="--period:3.47s;--phase:-0.43s" d="M459.4 391.4 h9.9" opacity=".3" stroke-width="0.85"/><path class="mg-glint" style="--period:4.43s;--phase:-0.30s" d="M444.2 397.6 h17.0" opacity=".3" stroke-width="0.57"/><path class="mg-glint" style="--period:1.85s;--phase:-3.17s" d="M468.6 403.8 h12.7" opacity=".3" stroke-width="1.25"/><path class="mg-glint" style="--period:3.39s;--phase:-4.23s" d="M456.4 410.0 h9.2" opacity=".3" stroke-width="0.67"/><path class="mg-glint" style="--period:3.56s;--phase:-2.11s" d="M451.0 416.2 h6.7" opacity=".3" stroke-width="0.67"/><path class="mg-glint" style="--period:2.67s;--phase:-4.42s" d="M456.6 422.4 h4.2" opacity=".3" stroke-width="0.95"/><path class="mg-glint" style="--period:2.80s;--phase:-1.13s" d="M441.9 428.6 h20.8" opacity=".3" stroke-width="0.48"/><path class="mg-glint" style="--period:2.44s;--phase:-3.93s" d="M439.8 434.8 h7.5" opacity=".3" stroke-width="0.67"/><path class="mg-glint" style="--period:4.37s;--phase:-1.31s" d="M441.4 441.0 h15.4" opacity=".3" stroke-width="1.10"/><path class="mg-glint" style="--period:3.47s;--phase:-4.24s" d="M448.9 447.2 h15.0" opacity=".3" stroke-width="1.09"/><path class="mg-glint" style="--period:2.83s;--phase:-1.73s" d="M455.1 453.4 h21.0" opacity=".3" stroke-width="1.27"/><path class="mg-glint" style="--period:2.68s;--phase:-4.12s" d="M458.2 459.6 h20.0" opacity=".3" stroke-width="0.97"/><path class="mg-glint" style="--period:3.11s;--phase:-1.53s" d="M434.7 465.8 h23.9" opacity=".3" stroke-width="0.67"/><path class="mg-glint" style="--period:3.74s;--phase:-0.63s" d="M431.0 472.0 h8.6" opacity=".3" stroke-width="0.67"/><path class="mg-glint" style="--period:2.87s;--phase:-3.53s" d="M452.7 478.2 h16.4" opacity=".3" stroke-width="0.67"/><path class="mg-glint" style="--period:2.16s;--phase:-1.00s" d="M447.5 484.4 h14.0" opacity=".3" stroke-width="0.57"/><path class="mg-glint" style="--period:3.67s;--phase:-1.00s" d="M479.5 490.6 h7.9" opacity=".3" stroke-width="1.00"/></g>
+          <g fill="none" stroke="none" aria-hidden="true">
+            <path id="mg-flight-a" d="M-40 161 C51 199 133 203 203 170 S263 123 289 128"/>
+            <path id="mg-flight-b" d="M955 -30 C849 90 734 132 630 155 S436 161 365 105"/>
+          </g>
+          <g class="mg-oriole" transform="translate(289 128) scale(0.78 0.78)">
+            <g class="mg-pose" transform="rotate(-5)">
+              <g class="mg-tail"><use href="#mg-tail"/></g>
+              <g class="mg-far" opacity="0"><use href="#mg-wing-open"/></g>
+              <use href="#mg-bird-body"/>
+              <g class="mg-near" opacity="0"><use href="#mg-wing-open"/></g>
+              <use class="mg-fold" href="#mg-wing-fold"/>
+              <g class="mg-feet"><use href="#mg-legs"/></g>
+            </g>
+          </g>
+          <g class="mg-oriole" transform="translate(365 105) scale(-0.70 0.70)">
+            <g class="mg-pose" transform="rotate(-5)">
+              <g class="mg-tail"><use href="#mg-tail"/></g>
+              <g class="mg-far" opacity="0"><use href="#mg-wing-open"/></g>
+              <use href="#mg-bird-body"/>
+              <g class="mg-near" opacity="0"><use href="#mg-wing-open"/></g>
+              <use class="mg-fold" href="#mg-wing-fold"/>
+              <g class="mg-feet"><use href="#mg-legs"/></g>
+            </g>
+          </g>
+          </svg>
+        </div>
+        <figcaption>
+          <div><span class="mg-eyebrow">LUNAR STUDY / 01</span><span class="mg-title en">Orioles under the Moon</span><span class="mg-title" data-lang="zh">月下双鹂</span></div>
+          <div class="mg-controls"><button type="button" class="mg-replay" hidden><span class="en">Replay flight</span><span data-lang="zh">重看黄鹂</span></button>
+          <button type="button" class="mg-pause" hidden aria-pressed="false"><span class="en">Pause water</span><span data-lang="zh">暂停水光</span></button></div>
+        </figcaption>
+      </figure>
+      <p class="summary-kicker">Sections at a glance · select to jump</p>
+      <div class="stats" aria-label="Homepage sections at a glance">
+        <a class="stat" href="#publications"><strong>02 / PUBLICATIONS</strong><small><span class="en">5 first-author · 3 collaborative papers</span><span data-lang="zh">5 篇第一作者 · 3 篇合作论文</span></small></a><a class="stat" href="#service"><strong>03 / ACADEMIC SERVICE</strong><small><span class="en">ICML 2025 · ACL 2025 · 4 journals</span><span data-lang="zh">ICML 2025 · ACL 2025 · 4 本期刊</span></small></a><a class="stat" href="#elsewhere"><strong>04 / ACHIEVEMENTS</strong><small><span class="en">2 patents · 2 competition results</span><span data-lang="zh">2 项专利 · 2 项竞赛成绩</span></small></a>
+      </div>
+      <section id="publications">
+        <div class="section-head"><div class="section-kicker">02 / Publications</div><div><h2 class="section-title en">Selected work</h2><h2 class="section-title" data-lang="zh">代表性成果</h2><p class="section-lead en">Selected papers on cross-domain sentiment analysis, multimodal emotion understanding, and recommendation.</p><p class="section-lead" data-lang="zh">涵盖跨领域情感分析、多模态情绪理解和推荐系统的代表性论文。</p></div></div>
+        <p class="paper-order-note"><span class="en">Within each group, papers are listed newest first by online publication date or, if unavailable, by the publication record. An accepted paper without a verified publication date is listed last.</span><span data-lang="zh">各组内按首次上线日期倒序排列，无上线日期时使用出版记录。已录用但尚未核实发表日期的论文置于末尾。</span></p>
+        <div class="publication-tools"><div class="pub-filters" role="group" aria-label="Filter publications"><button type="button" data-pub-filter="all" aria-pressed="true"><span class="en">All</span><span data-lang="zh">全部</span></button><button type="button" data-pub-filter="nlp" aria-pressed="false"><span class="en">NLP</span><span data-lang="zh">自然语言处理</span></button><button type="button" data-pub-filter="multimodal" aria-pressed="false"><span class="en">Multimodal</span><span data-lang="zh">多模态</span></button><button type="button" data-pub-filter="recommendation" aria-pressed="false"><span class="en">Recommendation</span><span data-lang="zh">推荐系统</span></button></div><span class="paper-count" aria-live="polite">08</span></div><div class="pub-list" id="publication-list">
+          <section class="paper-group" id="first-author-papers" aria-labelledby="first-author-papers-heading">
+            <h3 class="paper-group-heading" id="first-author-papers-heading"><span class="en">First-author papers</span><span data-lang="zh">第一作者论文</span></h3>
+            <div class="paper-group-list">
+          <article class="pub paper-card featured" id="coda" data-paper-topic="nlp"><figure class="paper-cover paper-original"><img alt="CoDA framework diagram" decoding="async" src="figure-coda.webp"></figure>
+            
+            <div class="pub-body"><div class="paper-kicker"><span><time datetime="2026-12-10">2026-12-10</time> / <span class="en">NLP</span><span data-lang="zh">自然语言处理</span></span><span class="paper-role"><span class="en">First author</span><span data-lang="zh">第一作者</span></span></div>
+              <h4><a href="https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-62123-2">Cross-Domain Aspect Sentiment Quadruplet Prediction with Self-Training and Progressive Contrastive Learning</a></h4>
+              <div class="authors"><b>Jiaming Huang</b>, Songbo Yang, Wentao Zhang, Zheng Hu, Mingfei Zhang, Jiawen Deng<sup>*</sup>, Fuji Ren<sup>*</sup></div>
+              <div class="venue">Frontiers of Computer Science (FCS) · <span class="en">Accepted manuscript online · 10 Dec 2026</span><span data-lang="zh">录用稿于 2026 年 12 月 10 日上线</span></div><div class="paper-ranks"><a class="paper-rank jcr" href="https://scholarbase.app/journal-finder/cmxatzbrb07lu01p7d2n1s8pl" title="Frontiers of Computer Science: JCR Q1 (2025 data)">JCR Q1</a> <a class="paper-rank jif" href="https://link.springer.com/journal/11704" title="Frontiers of Computer Science: Journal Impact Factor">IF 7.3</a> <a class="paper-rank cas" href="https://www.fenqubiao.com/"><span class="en">CAS Q2</span><span data-lang="zh">中科院二区</span></a> <a class="paper-rank ccf" href="https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml">CCF B</a> <a class="paper-rank caai" href="https://www.caai.cn/site/content/11659.html">CAAI T2</a></div>
+              <p class="paper-summary en">CoDA transfers aspect sentiment quadruplet prediction to domains without labeled training text. It filters target-domain pseudo-labels through self-training and progressively shifts contrastive learning from shared patterns to cross-domain differences.</p><p class="paper-summary" data-lang="zh">CoDA 将方面情感四元组预测迁移到缺少标注训练文本的目标领域。方法通过自训练筛选目标域伪标签，并在对比学习中先学习跨域共性，再学习领域差异。</p>
+              <div class="pub-links"><a class="pub-link" href="https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-62123-2"><span class="en">Journal page</span><span data-lang="zh">期刊页面</span> <span aria-hidden="true">↗</span></a> <a class="pub-link" href="https://doi.org/10.1007/s11704-026-62123-2"><span class="en">DOI</span><span data-lang="zh">DOI</span> <span aria-hidden="true">↗</span></a> <a class="pub-link" href="https://github.com/blueberry-hjm/CooooooDA"><span class="en">Project repository</span><span data-lang="zh">项目仓库</span> <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="pub paper-card" id="famf" data-paper-topic="multimodal"><figure class="paper-cover paper-original"><img alt="FAMF framework diagram" decoding="async" src="figure-famf.webp"></figure>
+            
+            <div class="pub-body"><div class="paper-kicker"><span><time datetime="2026-08">2026-08</time> / <span class="en">Multimodal</span><span data-lang="zh">多模态</span></span><span class="paper-role"><span class="en">First author</span><span data-lang="zh">第一作者</span></span></div>
+              <h4><a href="https://www.sciencedirect.com/science/article/pii/S1566253526006007">Frequency-aware alignment and modality-aware fusion for multimodal sentiment analysis</a></h4>
+              <div class="authors"><b>Jiaming Huang</b>, Yujie Yang, Bingyu Wan, Jiali You, Mingfei Zhang, Jiawen Deng, Fuji Ren</div>
+              <div class="venue">Information Fusion · Vol. 138 · Article 104724 · <span class="en">Feb 2027 issue</span><span data-lang="zh">2027 年 2 月刊</span></div><div class="paper-ranks"><a class="paper-rank jcr" href="https://dizin.docent.com.tr/en/dergiler/15662535" title="Information Fusion: JCR Q1 (2025 data)">JCR Q1</a> <a class="paper-rank jif" href="https://shop.elsevier.com/journals/information-fusion/1566-2535" title="Information Fusion: Journal Impact Factor">IF 17.4</a> <a class="paper-rank cas" href="https://www.fenqubiao.com/"><span class="en">CAS Q1 · Top</span><span data-lang="zh">中科院一区 · TOP</span></a> <span class="paper-rank neutral"><span class="en">CCF · not listed</span><span data-lang="zh">CCF · 未列入</span></span> <a class="paper-rank caai" href="https://www.caai.cn/site/content/11659.html">CAAI T2</a></div>
+              <p class="paper-summary en">FAMF uses wavelets to separate coarse sentiment cues from fine temporal detail in text, audio, and video. It aligns the two frequency components separately and adapts each modality’s contribution to the final sentiment prediction.</p><p class="paper-summary" data-lang="zh">FAMF 通过小波分解，将文本、音频和视频中的整体情感趋势与局部时序细节分离，分别对齐不同频率成分，再自适应调整各模态对情感预测的贡献。</p>
+              <div class="pub-links"><a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S1566253526006007"><span class="en">Paper</span><span data-lang="zh">论文</span> <span aria-hidden="true">↗</span></a> <a class="pub-link" href="https://doi.org/10.1016/j.inffus.2026.104724"><span class="en">DOI</span><span data-lang="zh">DOI</span> <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="pub paper-card" id="aoje" data-paper-topic="nlp"><figure class="paper-cover paper-original"><img alt="AOJE framework diagram" decoding="async" src="figure-aoje.webp"></figure>
+            
+            <div class="pub-body"><div class="paper-kicker"><span><time datetime="2024-11-25">2024-11-25</time> / <span class="en">NLP</span><span data-lang="zh">自然语言处理</span></span><span class="paper-role"><span class="en">First author</span><span data-lang="zh">第一作者</span></span></div>
+              <h4><a href="https://link.springer.com/article/10.1007/s10489-024-05865-5">An aspect-opinion joint extraction model for target-oriented opinion words extraction on global space</a></h4>
+              <div class="authors"><b>Jiaming Huang</b>, Xianyong Li, Yajun Du, Yongquan Fan, Dong Huang, Xiaoliang Chen</div>
+              <div class="venue">Applied Intelligence · Vol. 55 · Article 23</div><div class="paper-ranks"><a class="paper-rank jcr" href="https://scholar.pusan.ac.kr/journals/9154" title="Applied Intelligence: JCR Q2 (2025 data)">JCR Q2</a> <a class="paper-rank cas" href="https://www.fenqubiao.com/"><span class="en">CAS Q2</span><span data-lang="zh">中科院二区</span></a> <a class="paper-rank ccf" href="https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml">CCF C</a> <a class="paper-rank caai" href="https://www.caai.cn/site/content/11659.html">CAAI T3</a></div>
+              <p class="paper-summary en">The model jointly extracts aspects and their associated opinion expressions, covering cases where the aspect is explicitly named as well as cases where it must be inferred.</p><p class="paper-summary" data-lang="zh">该模型联合抽取方面及其对应的观点表达，同时处理方面被明确提及和需要从上下文推断的两种情形。</p>
+              <div class="pub-links"><a class="pub-link" href="https://link.springer.com/article/10.1007/s10489-024-05865-5"><span class="en">Paper</span><span data-lang="zh">论文</span> <span aria-hidden="true">↗</span></a> <a class="pub-link" href="https://doi.org/10.1007/s10489-024-05865-5"><span class="en">DOI</span><span data-lang="zh">DOI</span> <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="pub paper-card paper-no-figure" id="bemoji" data-paper-topic="nlp">
+            <div class="pub-body"><div class="paper-kicker"><span><time datetime="2024-11-01">2024-11-01</time> / <span class="en">NLP</span><span data-lang="zh">自然语言处理</span></span><span class="paper-role"><span class="en">First author</span><span data-lang="zh">第一作者</span></span></div>
+              <h4><a href="https://journals.sagepub.com/doi/10.3233/IDA-230864">Incorporating emoji sentiment information into a pre-trained language model for Chinese and English sentiment analysis</a></h4>
+              <div class="authors"><b>Jiaming Huang</b>, Xianyong Li, Qizhi Li, Yajun Du, Yongquan Fan, Xiaoliang Chen, Dong Huang, Shumin Wang</div>
+              <div class="venue">Intelligent Data Analysis · Vol. 28, No. 6 · pp. 1601–1625</div><div class="paper-ranks"><a class="paper-rank jcr" href="https://www.scholay.com/journal/2146/intelligent-data-analysis">JCR Q4</a> <a class="paper-rank cas" href="https://www.ablesci.com/journal/detail?id=pP3XOr"><span class="en">CAS Q4</span><span data-lang="zh">中科院四区</span></a> <a class="paper-rank ccf" href="https://www.ccf.org.cn/Academic_Evaluation/AI/">CCF C</a> <a class="paper-rank caai" href="https://cmsfiles.zhongkefu.com.cn/cmsrengongzhinengoss2025/Uploads/Download/2024-08-24/66c94462e9e47.pdf#page=22">CAAI T3</a></div>
+              <p class="paper-summary en">BEMOJI learns to predict emoji descriptions during BERT pretraining, then fuses text and emoji-description features for Chinese and English sentiment analysis.</p><p class="paper-summary" data-lang="zh">BEMOJI 在 BERT 预训练阶段学习预测表情符号的描述，再融合文本和表情描述特征，进行中英文情感分析。</p>
+              <div class="pub-links"><a class="pub-link" href="https://journals.sagepub.com/doi/10.3233/IDA-230864"><span class="en">Paper</span><span data-lang="zh">论文</span> <span aria-hidden="true">↗</span></a> <a class="pub-link" href="https://doi.org/10.3233/IDA-230864">DOI <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="pub paper-card" id="dual-cell" data-paper-topic="nlp"><figure class="paper-cover paper-original"><img src="figure-dual-cell.png" width="553" height="263" decoding="async" alt="Dual-Cell Fig. 2: explicit and implicit fields overlap in the global fields diagram" data-alt-en="Dual-Cell Fig. 2: explicit and implicit fields overlap in the global fields diagram" data-alt-zh="Dual-Cell 图 2：全局空间中显式场域与隐式场域的重合关系" title="Dual-Cell, Fig. 2 · © 2023 IEEE · DOI: 10.1109/SMC53992.2023.10393982"></figure>
+            <div class="pub-body"><div class="paper-kicker"><span><time datetime="2023">2023</time> / <span class="en">NLP</span><span data-lang="zh">自然语言处理</span></span><span class="paper-role"><span class="en">First author</span><span data-lang="zh">第一作者</span></span></div>
+              <h4><a href="https://ieeexplore.ieee.org/document/10393982">Dual-Cell Recurrent Network for Target-Oriented Opinion Word Extraction on Global Fields</a></h4>
+              <div class="authors"><b>Jiaming Huang</b>, Xianyong Li, Yajun Du, Chunzhi Xie, Xiaoliang Chen, Yongquan Fan</div>
+              <div class="venue">IEEE International Conference on Systems, Man, and Cybernetics (SMC 2023) · pp. 2126–2131</div><div class="paper-ranks"><span class="paper-rank neutral"><span class="en">JCR · not applicable</span><span data-lang="zh">JCR · 不适用</span></span> <span class="paper-rank neutral"><span class="en">CAS · not applicable</span><span data-lang="zh">中科院 · 不适用</span></span> <a class="paper-rank ccf" href="https://www.ccf.org.cn/Academic_Evaluation/Cross_Compre_Emerging/">CCF C</a> <a class="paper-rank caai" href="https://cmsfiles.zhongkefu.com.cn/cmsrengongzhinengoss2025/Uploads/Download/2024-08-24/66c94462e9e47.pdf">CAAI T3</a> <a class="paper-rank core" href="https://portal.core.edu.au/conf-ranks/611/" title="IEEE SMC: ICORE 2026 rank B (also CORE 2023 B)">CORE B</a></div>
+              <p class="paper-summary en">The dual-cell recurrent network extracts opinion words linked to explicit and implicit targets across the full text.</p><p class="paper-summary" data-lang="zh">双单元循环网络从全文中提取与显式和隐式目标相关的观点词。</p>
+              <div class="pub-links"><a class="pub-link" href="https://ieeexplore.ieee.org/document/10393982"><span class="en">Paper</span><span data-lang="zh">论文</span> <span aria-hidden="true">↗</span></a> <a class="pub-link" href="https://doi.org/10.1109/SMC53992.2023.10393982">DOI <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+            </div>
+          </section>
+          <section class="paper-group" id="collaborative-papers" aria-labelledby="collaborative-papers-heading">
+            <h3 class="paper-group-heading" id="collaborative-papers-heading"><span class="en">Collaborative papers</span><span data-lang="zh">合作论文</span></h3>
+            <div class="paper-group-list">
+          <article class="pub paper-card" id="dcpm-ovmer" data-paper-topic="multimodal"><figure class="paper-cover paper-original"><img alt="DCPM-OVMER framework diagram" decoding="async" src="figure-dcpm-ovmer.webp"></figure>
+            
+            <div class="pub-body"><div class="paper-kicker"><span><time datetime="2026-12-09">2026-12-09</time> / <span class="en">Multimodal</span><span data-lang="zh">多模态</span></span><span class="paper-role"><span class="en">Workshop</span><span data-lang="zh">研讨会</span></span></div>
+              <h4><a href="https://doi.org/10.1145/3840474.3840531">DCPM-OVMER: Open-Vocabulary Multimodal Emotion Recognition via Dynamic Context Power Modulation</a></h4>
+              <div class="authors">Bingyu Wan, Tianle Shi, <b>Jiaming Huang</b>, Fuji Ren</div>
+              <div class="venue">MRAC 2026 · <span class="en">Workshop at ACM Multimedia</span><span data-lang="zh">ACM Multimedia 研讨会</span></div><div class="paper-ranks"><span class="paper-rank neutral"><span class="en">JCR · not applicable</span><span data-lang="zh">JCR · 不适用</span></span> <span class="paper-rank neutral"><span class="en">CAS · not applicable</span><span data-lang="zh">中科院 · 不适用</span></span> <span class="paper-rank neutral"><span class="en">CCF · not listed</span><span data-lang="zh">CCF · 未列入</span></span> <span class="paper-rank neutral"><span class="en">CAAI · not listed</span><span data-lang="zh">CAAI · 未列入</span></span> <a class="paper-rank neutral" href="https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml"><span class="en">Host: ACM MM · CCF A</span><span data-lang="zh">主会 ACM MM · CCF A</span></a> <a class="paper-rank neutral" href="https://portal.core.edu.au/conf-ranks/?by=all&amp;search=MRAC&amp;source=ICORE2026"><span class="en">CORE · not listed</span><span data-lang="zh">CORE · 未列入</span></a> <a class="paper-rank neutral" href="https://portal.core.edu.au/conf-ranks/37/" title="ACM Multimedia main conference: ICORE 2026 rank A*; this workshop does not inherit the rank"><span class="en">Host: ACM MM · CORE A*</span><span data-lang="zh">主会 ACM MM · CORE A*</span></a></div>
+              <p class="paper-summary en">The work explores how to adjust the influence of context dynamically when predicting emotions from multimodal inputs without a fixed label list.</p><p class="paper-summary" data-lang="zh">该研究面向不依赖固定标签集的多模态情绪识别，探索如何动态调节上下文线索对情绪预测的影响。</p>
+              <div class="pub-links"><a class="pub-link" href="https://doi.org/10.1145/3840474.3840531"><span class="en">Paper / DOI</span><span data-lang="zh">论文 / DOI</span> ↗</a> <a class="pub-link" href="https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=4"><span class="en">Conference programme</span><span data-lang="zh">会议日程</span> <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="pub paper-card" id="react" data-paper-topic="recommendation"><figure class="paper-cover paper-original"><img alt="ReACT framework diagram" decoding="async" src="figure-react.webp"></figure>
+            
+            <div class="pub-body"><div class="paper-kicker"><span><time datetime="2025-08">2025-08</time> / <span class="en">Recommendation</span><span data-lang="zh">推荐系统</span></span><span class="paper-role"><span class="en">Co-authored</span><span data-lang="zh">合作论文</span></span></div>
+              <h4><a href="https://www.sciencedirect.com/science/article/abs/pii/S030645732500295X">Retrieval-enhanced, Adaptively Collaborative, and Temporal-aware user behavior comprehension for LLM-based sequential recommendation</a></h4>
+              <div class="authors">Zheng Hu, Yongsen Pan, Zetao Li, <b>Jiaming Huang</b>, Satoshi Nakagawa, Jiawen Deng, Shimin Cai, Fuji Ren</div>
+              <div class="venue">Information Processing &amp; Management · Vol. 63 · Article 104354</div><div class="paper-ranks"><a class="paper-rank jcr" href="https://www.iit.comillas.edu/publicacion/info_revista/en/659/Information_Processing_%26_Management" title="Information Processing &amp; Management: JCR Q1 (2025 data)">JCR Q1</a> <a class="paper-rank jif" href="https://www.sciencedirect.com/journal/information-processing-and-management" title="Information Processing &amp; Management: Journal Impact Factor">IF 8.1</a> <a class="paper-rank cas" href="https://www.fenqubiao.com/"><span class="en">CAS Q1 · Top</span><span data-lang="zh">中科院一区 · TOP</span></a> <a class="paper-rank ccf" href="https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml">CCF B</a> <a class="paper-rank caai" href="https://www.caai.cn/site/content/11659.html">CAAI T2</a></div>
+              <p class="paper-summary en">ReACT uses retrieval and temporal information to help a language model identify which past interactions matter for the recommendation at hand.</p><p class="paper-summary" data-lang="zh">ReACT 结合检索与时间信息，帮助大语言模型从用户历史交互中找出与当前推荐相关的行为。</p>
+              <div class="pub-links"><a class="pub-link" href="https://www.sciencedirect.com/science/article/abs/pii/S030645732500295X"><span class="en">Paper</span><span data-lang="zh">论文</span> <span aria-hidden="true">↗</span></a> <a class="pub-link" href="https://doi.org/10.1016/j.ipm.2025.104354"><span class="en">DOI</span><span data-lang="zh">DOI</span> <span aria-hidden="true">↗</span></a> <a class="pub-link" href="https://github.com/laowangzi/ReACT"><span class="en">Core code</span><span data-lang="zh">核心代码</span> <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="pub paper-card paper-no-figure" id="hsic" data-paper-topic="nlp">
+            
+            <div class="pub-body"><div class="paper-kicker"><span>2026 / <span class="en">NLP</span><span data-lang="zh">自然语言处理</span></span><span class="paper-role"><span class="en">Accepted</span><span data-lang="zh">已录用</span></span></div>
+              <h4><a href="https://2026.acaitconf.com/">Decoupling of Multidimensional Semantics for LLMs via HSIC: Mitigating Shortcut Learning in Financial Narratives</a></h4>
+              <div class="authors">Zhang M., Hu Z., Li X., Liu C., <b>Huang J.</b>, et al.</div>
+              <div class="venue">ACAIT 2026</div><div class="paper-ranks"><span class="paper-rank neutral"><span class="en">JCR · not applicable</span><span data-lang="zh">JCR · 不适用</span></span> <span class="paper-rank neutral"><span class="en">CAS · not applicable</span><span data-lang="zh">中科院 · 不适用</span></span> <span class="paper-rank neutral"><span class="en">CCF · not listed</span><span data-lang="zh">CCF · 未列入</span></span> <a class="paper-rank caai" href="https://www.caai.cn/site/content/11659.html">CAAI T3</a> <a class="paper-rank neutral" href="https://portal.core.edu.au/conf-ranks/?by=all&amp;search=ACAIT&amp;source=ICORE2026"><span class="en">CORE · not listed</span><span data-lang="zh">CORE · 未列入</span></a></div>
+              <p class="paper-summary en">The work uses the Hilbert–Schmidt Independence Criterion (HSIC) to separate semantic factors in financial narratives and reduce reliance on spurious cues.</p><p class="paper-summary" data-lang="zh">该研究利用 Hilbert–Schmidt 独立性准则（HSIC）解耦金融叙事中的不同语义因素，减少模型对虚假线索的依赖。</p>
+<p class="link-note"><span class="en">No public paper link verified yet.</span><span data-lang="zh">暂未核实公开论文链接。</span></p><div class="pub-links"><a class="pub-link" href="https://2026.acaitconf.com/"><span class="en">Conference website</span><span data-lang="zh">会议官网</span> ↗</a></div>
+            </div>
+          </article>
+            </div>
+          </section>
+        </div>
+        <p class="pub-legend en">* Corresponding authors (where marked).</p><p class="pub-legend" data-lang="zh">* 表示通讯作者（仅在已标注条目中适用）。</p>
+<p class="rank-note"><span class="en">JCR badges report the journal’s JIF quartile (2025 data, 2026 release) and link to lookup records. Linked IF badges show the journal’s impact factor; values below 6 are omitted. JCR and IF do not apply to conference papers. CAS badges use 2025 major categories except Applied Intelligence, which uses the December 2023 edition in effect when the article first appeared online in November 2024; CCF uses the 2026 final list; CAAI uses the December 2026 public-comment edition. CORE uses the ICORE 2026 conference rankings. Conference workshops do not inherit their host’s classification.</span><span data-lang="zh">JCR 标签显示期刊的影响因子分区（2025 年数据，2026 年发布），点击可查看依据。期刊影响因子（IF）低于 6 不显示；会议论文不适用。中科院按 2025 年大类分区，Applied Intelligence 按论文于 2024 年 11 月首次上线时适用的 2023 年 12 月升级版大类分区；CCF 按 2026 年正式版，CAAI 按 2026 年 12 月公示版；CORE 按 ICORE 2026 会议评级。研讨会不沿用主会分级。</span></p>
+      </section>
+      <section id="service">
+        <div class="section-head"><div class="section-kicker">03 / Academic Service</div><div><h2 class="section-title en">Peer review</h2><h2 class="section-title" data-lang="zh">学术审稿</h2><p class="section-lead en">Reviewer for international conferences and journals in machine learning, NLP, and intelligent systems.</p><p class="section-lead" data-lang="zh">为机器学习、自然语言处理与智能系统领域的国际会议和期刊提供同行评审。</p></div></div>
+        <div class="service-panel">
+          <div class="service-card"><h3>Conferences</h3><div class="service-list"><span class="service-chip"><b>ICML 2025</b> · CCF-A</span><span class="service-chip"><b>ACL 2025</b> · CCF-A</span></div></div>
+          <div class="service-card"><h3>Journals</h3><div class="service-list"><span class="service-chip"><b>Knowledge-Based Systems</b> · CAS Q1 TOP</span><span class="service-chip"><b>Information Fusion</b> · CAS Q1 TOP</span><span class="service-chip"><b>Expert Systems with Applications</b> · ESWA</span><span class="service-chip"><b>Neural Networks</b> · CAS Q2</span></div><p class="service-note">Journal quartile labels follow the information provided by the researcher.</p></div>
+        </div>
+      </section>
+      <section id="elsewhere">
+        <div class="section-head"><div class="section-kicker">04 / Achievements</div><div><h2 class="section-title en">Education &amp; other achievements</h2><h2 class="section-title" data-lang="zh">教育与其他成果</h2></div></div>
+        <div class="timeline">
+          <div class="timeline-row"><span class="date"><span class="en">2024.09 – Present</span><span data-lang="zh">2024.09 至今</span></span><strong><span class="en">Ph.D. Student · University of Electronic Science and Technology of China</span><span data-lang="zh">博士研究生 · 电子科技大学</span></strong><span>Chengdu, China</span></div>
+          <div class="timeline-row" id="competition-results"><span class="date">2026</span><strong>MER2026 Challenge · Track 2 (MER-FG), Rank 10</strong><span>Score 72.9024</span></div>
+          <div class="timeline-row"><span class="date">2025</span><strong>IEEE Xtreme 19.0 Programming Competition · OrangeTeam</strong><span>Global Rank 23</span></div>
+          <div class="timeline-row" id="patents"><span class="date">Patent</span><strong>Emotion analysis based on a global training space</strong><span>Granted · 2nd inventor</span></div>
+          <div class="timeline-row"><span class="date">Patent</span><strong>Multi-agent sentiment analysis for financial long texts</strong><span>Filed · 4th inventor</span></div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><span>© 2026 Huang Jiaming · 黄珈铭</span><span class="mono">NLP · MULTIMODAL AFFECTIVE COMPUTING · MLLM</span></footer>
+  </div>
+  <script>
+    const langButton = document.getElementById('langToggle');
+    const gallery = document.getElementById('profile-photos');
+    const frames = [...gallery.querySelectorAll('.photo-frame')];
+    const controls = [...gallery.querySelectorAll('.photo-thumb')];
+    const photos = frames.map(frame => frame.querySelector('img'));
+    const counter = gallery.querySelector('.photo-count');
+    const announcement = document.getElementById('photo-status');
+    let activePhoto = 0;
+    function updateLanguage(zh) {
+      document.body.classList.toggle('zh', zh);
+      document.documentElement.lang = zh ? 'zh-CN' : 'en';
+      langButton.setAttribute('aria-label', zh ? 'Switch to English' : '切换至中文');
+      gallery.setAttribute('aria-label', zh ? '个人照片' : 'Personal photos');
+      photos.forEach(photo => { photo.alt = zh ? photo.dataset.altZh : photo.dataset.altEn; });
+    }
+    langButton.addEventListener('click', () => updateLanguage(!document.body.classList.contains('zh')));
+    controls.forEach((button, index) => {
+      button.addEventListener('click', () => selectPhoto(index));
+      button.addEventListener('keydown', event => {
+        if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+        event.preventDefault();
+        const next = event.key === 'Home' ? 0 : event.key === 'End' ? controls.length - 1
+          : (index + (event.key === 'ArrowRight' ? 1 : -1) + controls.length) % controls.length;
+        controls[next].focus();
+        selectPhoto(next);
+      });
+    });
+    function selectPhoto(index) {
+      if (index === activePhoto) return;
+      activePhoto = index;
+      frames.forEach((frame, i) => { frame.hidden = i !== index; });
+      controls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+      counter.textContent = `0${index + 1} / 0${frames.length}`;
+      announcement.textContent = photos[index].alt;
+    }
+    updateLanguage(false);
+
+    const cards = [...document.querySelectorAll('.paper-card')];
+    const paperGroups = [...document.querySelectorAll('.paper-group')];
+    const filters = [...document.querySelectorAll('[data-pub-filter]')];
+    filters.forEach(button => button.addEventListener('click', () => {
+      const key = button.dataset.pubFilter;
+      filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      cards.forEach(card => { card.hidden = key !== 'all' && card.dataset.paperTopic !== key; });
+      paperGroups.forEach(group => { group.hidden = !group.querySelector('.paper-card:not([hidden])'); });
+      document.querySelector('.paper-count').textContent = String(cards.filter(card => !card.hidden).length).padStart(2, '0');
+    }));
+    const updateFilterLanguage = () => {
+      const zh = document.documentElement.lang === 'zh-CN';
+      document.querySelector('.pub-filters').setAttribute('aria-label',zh ? '筛选论文' : 'Filter publications');
+    };
+    langButton.addEventListener('click', updateFilterLanguage);
+    updateFilterLanguage();
+
+
+    // An original typeset whale shoal, with the swimming paths confined to clear space.
+    (() => {
+      const canvas = document.getElementById('whale-stream-canvas');
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      const motion = matchMedia('(prefers-reduced-motion: reduce)');
+      const compact = matchMedia('(max-width:1199px)');
+      const mask = document.createElement('canvas');
+      mask.width = 260; mask.height = 124;
+      const ink = mask.getContext('2d', {willReadFrequently:true});
+      if (!ink) return;
+      const paint = (shape,tone) => {
+        ink.fillStyle='rgb('+tone+','+tone+','+tone+')';
+        ink.fill(new Path2D(shape));
+      };
+      paint('M25 58 C13 54 4 44 1 30 C12 31 23 37 29 43 C34 31 47 27 60 28 C55 40 46 49 37 54 C62 66 76 61 94 55 C119 37 158 27 199 32 C226 35 251 45 255 60 C261 77 240 91 205 93 C166 98 125 83 95 77 C66 71 50 71 25 58 Z',192);
+      paint('M95 68 C136 68 164 84 198 84 C223 84 245 77 253 65 C251 83 231 93 198 93 C157 95 133 83 95 75 Z',105);
+      paint('M163 70 C156 93 132 106 115 106 C124 97 131 84 134 78 C142 70 152 68 163 70 Z',154);
+      paint('M211 52 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z',255);
+      const pixels = ink.getImageData(0,0,260,124).data;
+      const palettes=['·:;~','ox+*','S%&W','●'];
+      function sprite(step) {
+        const points=[];
+        for(let y=25;y<109;y+=step*1.42)for(let x=0;x<260;x+=step) {
+          const i=(Math.floor(y)*260+x)*4;
+          if(pixels[i+3]<125)continue;
+          const v=pixels[i], chars=palettes[v>239?3:v>170?2:v>125?1:0];
+          points.push([x-130,y-61,chars[(x*7+Math.round(y)*11)%chars.length],v]);
+        }
+        return points;
+      }
+      let width=0,height=0,gutter=0,group=[],previous=null,frame=0,drawn=0,elapsed=0;
+      function fit(){
+        const rect=canvas.getBoundingClientRect(), ratio=Math.min(devicePixelRatio || 1,2);
+        width=rect.width;height=rect.height;
+        canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio);
+        ctx.setTransform(ratio,0,0,ratio,0,0);
+        ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#34786e';
+        gutter=Math.max(0,(width-document.querySelector('.wrap').getBoundingClientRect().width)/2);
+        const length=compact.matches?Math.min(107,width*.27):Math.min(188,Math.max(115,gutter*1.32));
+        const p=sprite(compact.matches?13:9);
+        group=compact.matches?[{length,point:p,phase:0,side:1}]:[{length,point:p,phase:0,side:1},{length:length*.84,point:p,phase:2.2,side:-1}];
+        draw();
+      }
+      function draw(){
+        ctx.clearRect(0,0,width,height);
+        if(width<=0||height<=0)return;
+        for(const {length,point,phase,side} of group){
+          const small=compact.matches, size=length/260;
+          const t=elapsed*(side===1?.18:.21)+phase+.63;
+          const mid=side===1?gutter*.54:width-gutter*.54;
+          const x=small?(width+length)*((elapsed/22+.31)%1)-length*.5:mid+Math.cos(t)*gutter*.13;
+          const y=small?height*.52+5*Math.sin(elapsed*.56):height*.48+Math.sin(t)*height*.28;
+          const a=small?.12*Math.sin(elapsed*.56):(side===1?1:-1)*(Math.cos(t)>0?.95:-.95)+.18*Math.sin(t);
+          ctx.save();
+          if(!small){
+            ctx.beginPath();ctx.rect(side===1?0:width-gutter+4,0,Math.max(0,gutter-4),height);ctx.clip();
+          }
+          ctx.translate(x,y);ctx.rotate(a);if(side===-1)ctx.scale(-1,1);
+          ctx.font='600 '+(small?5:Math.max(6,Math.min(8,length/21)))+'px ui-monospace, monospace';
+          for(const [px,py,g,tone] of point){
+            const ripple=Math.max(0,-px/130)**2*6*Math.sin(elapsed*3+px*.045+phase);
+            ctx.globalAlpha=(small?.46:.38)*(tone===255?1.6:tone/200);
+            ctx.fillText(g,px*size,(py+ripple)*size);
+          }
+          for(let j=0;j<5;j++){
+            const q=(elapsed*.34+j/5)%1;
+            ctx.globalAlpha=.31*(1-q);
+            ctx.fillText(j%2?'°':'·',(88-22*q+7*Math.sin(j+10*q))*size,(-27-54*q)*size);
+          }
+          ctx.restore();
+        }
+        canvas.dataset.frame=String(++drawn);
+      }
+      function animate(now){
+        if(previous===null)previous=now;
+        const delta=now-previous;
+        if(delta>=38){elapsed+=Math.min(delta/1000,.1);previous=now;draw();}
+        frame=requestAnimationFrame(animate);
+      }
+      function play(){
+        cancelAnimationFrame(frame);previous=null;
+        if(document.hidden||motion.matches){draw();return;}
+        frame=requestAnimationFrame(animate);
+      }
+      window.addEventListener('resize', fit, {passive:true});
+      document.addEventListener('visibilitychange',play);
+      motion.addEventListener('change',play);
+      fit();play();
+    })();
+  </script>
+
+  <script>
+  (() => {
+    const scene = document.getElementById('moon-garden');
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const button = scene.querySelector('.mg-replay');
+    const pause = scene.querySelector('.mg-pause');
+    let waterPaused = false;
+    const syncWater = () => {
+      scene.classList.toggle('mg-active', onscreen && !document.hidden && !motion.matches && !waterPaused);
+      pause.hidden = motion.matches;
+      pause.setAttribute('aria-pressed', String(waterPaused));
+      pause.querySelector('.en').textContent = waterPaused ? 'Resume water' : 'Pause water';
+      pause.querySelector('[data-lang="zh"]').textContent = waterPaused ? '继续水光' : '暂停水光';
+    };
+    const tracks = ['mg-flight-a', 'mg-flight-b'].map(id => document.getElementById(id));
+    const birds = tracks.map((path, i) => {
+      const node = scene.querySelectorAll('.mg-oriole')[i];
+      const bits = Object.fromEntries(['pose','near','far','tail','fold','feet'].map(key => [key,node.querySelector('.mg-'+key)]));
+      return {node,...bits,path,len:path.getTotalLength(),start:[.08,.42][i],dur:[5.7,7.55][i],x:[289,365][i],y:[128,105][i],face:[1,-1][i],size:[.78,.70][i]};
+    });
+    const clamp = u => Math.max(0,Math.min(1,u));
+    const smooth = u => {u=clamp(u);return u*u*(3-2*u);};
+    let token = 0, clock = 0, last = null, active = false, began = false, onscreen = false;
+    function label(en, zh) {
+      button.querySelector('.en').textContent = en;
+      button.querySelector('[data-lang="zh"]').textContent = zh;
+    }
+    function perch(b) {
+      b.node.setAttribute('transform', `translate(${b.x} ${b.y}) scale(${b.face*b.size} ${b.size})`);
+      b.pose.setAttribute('transform','rotate(-5)');
+      b.tail.removeAttribute('transform');
+      b.near.setAttribute('opacity','0'); b.far.setAttribute('opacity','0');
+      b.fold.setAttribute('opacity','1'); b.feet.setAttribute('opacity','1'); b.feet.removeAttribute('transform');
+    }
+    function finish() {
+      active = false;
+      if (token) cancelAnimationFrame(token);
+      token = 0; birds.forEach(perch);
+      syncWater();
+      scene.dataset.flight = 'perched';
+      button.hidden = motion.matches;
+      label('Replay flight', '重看黄鹂');
+    }
+    function draw(b, i, t) {
+      const time = Math.max(0,t-b.start), u = clamp(time/b.dur);
+      if (u >= 1) { perch(b); return; }
+      // In the approach segment arc-length speed decreases continuously to zero.
+      const brake = .68, k = 2/(1+brake), z = (u-brake)/(1-brake);
+      const travel = u <= brake ? k*u : k*(brake+(1-brake)/2*(z+Math.sin(Math.PI*z)/Math.PI));
+      const d = b.len*travel;
+      const q = b.path.getPointAtLength(d);
+      const lead = b.path.getPointAtLength(Math.min(b.len,d+5));
+      const trail = b.path.getPointAtLength(Math.max(0,d-5));
+      const pitch = Math.atan2(lead.y-trail.y,Math.max(1,Math.abs(lead.x-trail.x)))*180/Math.PI;
+      const flair = smooth((u-.83)/.115);
+      const touch = smooth((u-.95)/.05);
+      const settle = smooth((u-.90)/.10);
+      const beat = Math.sin(time*2*Math.PI*(i ? 5.4 : 5.9)+i*.65);
+      const glide = smooth(.5+.5*Math.sin(time*1.53+i+.6))*.82*(1-flair);
+      const bob = beat*(1-glide)*.38*(1-settle);
+      const tilt = (pitch*(1-flair) - 20*flair)*(1-touch)-5*touch;
+      b.node.setAttribute('transform',`translate(${q.x.toFixed(2)} ${(q.y+bob).toFixed(2)}) scale(${b.face*b.size} ${b.size})`);
+      b.pose.setAttribute('transform',`rotate(${tilt.toFixed(1)})`);
+      const stroke = beat*(1-glide);
+      const fold = smooth((u-.955)/.045);
+      const mirror = .56 + stroke*.39 + flair*.15;
+      b.near.setAttribute('transform',`rotate(${(stroke*48-flair*18).toFixed(2)} 1 -3) scale(${(1-.24*fold).toFixed(2)} ${mirror.toFixed(2)})`);
+      b.far.setAttribute('transform',`translate(3 -3) rotate(${(-12+stroke*23).toFixed(2)} 1 -3) scale(.85 ${(.64+stroke*.53).toFixed(2)})`);
+      b.near.setAttribute('opacity',(1-fold).toFixed(3)); b.far.setAttribute('opacity',(.56*(1-fold)).toFixed(3)); b.fold.setAttribute('opacity',fold.toFixed(3));
+      b.tail.setAttribute('transform',`rotate(${((-stroke*6-flair*13)*(1-touch)).toFixed(1)} -8 2)`);
+      b.feet.setAttribute('opacity',flair.toFixed(3)); b.feet.setAttribute('transform',`translate(0 ${(-3*(1-flair)).toFixed(2)})`);
+    }
+    function frame(now) {
+      token = 0;
+      if (!active || !onscreen || document.hidden) { last = null; return; }
+      if (last !== null) clock += Math.min(55,now-last)/1000;
+      last = now;
+      birds.forEach((b,i)=>draw(b,i,clock));
+      if (clock >= 7.97) finish(); else token = requestAnimationFrame(frame);
+    }
+    function refresh() {
+      syncWater();
+      if (active && onscreen && !document.hidden && !token) token = requestAnimationFrame(frame);
+      if (!onscreen || document.hidden) last = null;
+    }
+    function play() {
+      if (motion.matches) return;
+      began = true; clock = 0; last = null; active = true;
+      scene.dataset.flight = 'flying'; button.hidden = false;
+      label('Skip to willow', '直接看栖柳');
+      birds.forEach((b,i)=>draw(b,i,0));
+      refresh();
+    }
+    button.addEventListener('click', () => active ? finish() : play());
+    pause.addEventListener('click', () => { waterPaused = !waterPaused; syncWater(); });
+    document.addEventListener('visibilitychange', refresh);
+    motion.addEventListener('change', finish);
+    finish();
+    new IntersectionObserver(([entry]) => {
+      onscreen = entry.isIntersecting;
+      if (onscreen && !began && !motion.matches) play();
+      refresh();
+    }, {threshold:.32}).observe(scene);
+  })();
+  </script>
+</body>
+</html>
